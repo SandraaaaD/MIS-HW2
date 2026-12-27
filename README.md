@@ -1,27 +1,20 @@
-# Лабораториска вежба 2 - Рецепти
+# domashno2_mis
 
-Flutter апликација за прикажување на рецепти со користење на [TheMealDB API](https://www.themealdb.com/api.php).
+A new Flutter project.
 
-## Функционалности
+## Getting Started
 
-- Листа од категории на јадења (слика, име, краток опис) со пребарување
-- Јадења по категорија во grid приказ, со пребарување
-- Детален рецепт: слика, состојки, инструкции и YouTube линк
-- Рандом рецепт на денот (копче во AppBar)
+This project is a starting point for a Flutter application.
 
-## Структура
+A few resources to get you started if this is your first Flutter project:
 
-- `models` - MealCategory, Meal, Recipe
-- `services` - ApiService (повици до API)
-- `screens` - категории, јадења, рецепт
-- `widgets` - картички, поле за пребарување, порака за грешка
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-## Стартување
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
 
-```
-flutter pub get
-flutter run
-```
 
 # Screenshots
-
